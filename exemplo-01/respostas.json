@@ -1,0 +1,146 @@
+[
+  {
+    "idade": "junior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_1",
+    "valor": 500.51
+  },
+  {
+    "idade": "junior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_2",
+    "valor": 439.89
+  },
+  {
+    "idade": "junior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_3",
+    "valor": 491.16
+  },
+  {
+    "idade": "junior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_4",
+    "valor": 601.5
+  },
+  {
+    "idade": "junior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_1",
+    "valor": 487.91
+  },
+  {
+    "idade": "junior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_2",
+    "valor": 527.54
+  },
+  {
+    "idade": "junior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_3",
+    "valor": 537.32
+  },
+  {
+    "idade": "junior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_4",
+    "valor": 603.66
+  },
+  {
+    "idade": "pleno",
+    "sexo": "masculino",
+    "trimestre": "trimestre_1",
+    "valor": 540.89
+  },
+  {
+    "idade": "pleno",
+    "sexo": "masculino",
+    "trimestre": "trimestre_2",
+    "valor": 479.31
+  },
+  {
+    "idade": "pleno",
+    "sexo": "masculino",
+    "trimestre": "trimestre_3",
+    "valor": 534.15
+  },
+  {
+    "idade": "pleno",
+    "sexo": "masculino",
+    "trimestre": "trimestre_4",
+    "valor": 512.3
+  },
+  {
+    "idade": "pleno",
+    "sexo": "feminino",
+    "trimestre": "trimestre_1",
+    "valor": 462.5
+  },
+  {
+    "idade": "pleno",
+    "sexo": "feminino",
+    "trimestre": "trimestre_2",
+    "valor": 505.32
+  },
+  {
+    "idade": "pleno",
+    "sexo": "feminino",
+    "trimestre": "trimestre_3",
+    "valor": 481.81
+  },
+  {
+    "idade": "pleno",
+    "sexo": "feminino",
+    "trimestre": "trimestre_4",
+    "valor": 456.48
+  },
+  {
+    "idade": "senior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_1",
+    "valor": 541.24
+  },
+  {
+    "idade": "senior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_2",
+    "valor": 469.49
+  },
+  {
+    "idade": "senior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_3",
+    "valor": 522.8
+  },
+  {
+    "idade": "senior",
+    "sexo": "masculino",
+    "trimestre": "trimestre_4",
+    "valor": 448.97
+  },
+  {
+    "idade": "senior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_1",
+    "valor": 504.84
+  },
+  {
+    "idade": "senior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_2",
+    "valor": 526.53
+  },
+  {
+    "idade": "senior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_3",
+    "valor": 513.82
+  },
+  {
+    "idade": "senior",
+    "sexo": "feminino",
+    "trimestre": "trimestre_4",
+    "valor": 482.45
+  }
+]
